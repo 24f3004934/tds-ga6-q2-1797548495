@@ -1,1 +1,3 @@
-# tds-ga6-q2-1797548495
+# TDS 2026 Sep GA6 - Q2: The chart without a CSV
+
+Automated agent setup to read the chart and publish the JSON values.
